@@ -16,16 +16,16 @@ class EmployeesController extends Controller
     {
         $request->validate([
             "name"=> "required|string|min:4",
-            "email"=> "required|string",
-            "position" => "required|string",
-            "description" => 'required|string'
+            "age"=> "required",
+            "address" => "required|string",
+            "phone" => "required"
         ]);
 
         Employees::create([
             'name'=> $request->name,
-            'email'=> $request->email,
-            'position' => $request->position,
-            'description'=> $request->description
+            'age'=> $request->age,
+            'address' => $request->address,
+            'phone'=> $request->phone
         ]);
 
         return redirect('/add-employees');

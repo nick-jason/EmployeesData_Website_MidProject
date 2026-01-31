@@ -20,29 +20,24 @@
 @endsection
 
 @section('add_employees')
-    <div class="margin-overall">
+    <div class="mt-3 mx-5">
         <form action="/create" method="post">
             @csrf
             <div class="mb-3">
-                <label for="name" class="form-label">Name</label>
-                <input type="text" name="name" class="form-control">
+                <label for="inputName" class="form-label">Name*</label>
+                <input type="text" name="name" id="inputName" class="form-control" minlength="5" maxlength="20" placeholder="Enter name here" required>
             </div>
             <div class="mb-3">
-                <label for="email" class="form-label">Email address</label>
-                <input type="email" name="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <label for="inputAge" class="form-label">Age*</label>
+                <input type="number" name="age" id="inputAge" class="form-control" min="21" placeholder="Enter age here" required>
             </div>
             <div class="mb-3">
-                <label for="position">Position</label>
-                <select class="form-select" name="position" aria-label="Default select example">
-                    <option selected>Choose the position here</option>
-                    <option value="CEO">CEO</option>
-                    <option value="Manager">Manager</option>
-                    <option value="Staff">Staff</option>
-                </select>
+                <label for="inputAddress" class="form-label">Address*</label>
+                <input type="text" class="form-control" id="inputAddress" minlength="10" maxlength="40" name="address" placeholder="Enter address here" required>
             </div>
             <div class="mb-3">
-                <label for="description" class="form-label">Description</label>
-                <textarea class="form-control" name="description" id="exampleFormControlTextarea1" rows="3"></textarea>
+                <label for="inputPhone" class="form-label">Phone Number*</label>
+                <input type="tel" id="phone" name="phone" minlength="9" maxlength="12" pattern="08[0-9]{7,10}" class="form-control" placeholder="Enter phonenumber here (08...)" required>
             </div>
             <div class="mt-4">
                 <button type="submit" class="btn btn-primary">Submit</button>

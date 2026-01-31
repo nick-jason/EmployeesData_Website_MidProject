@@ -29,39 +29,13 @@
             @foreach ($employeesList as $employees)
                 <a href="#" class="list-group-item list-group-item-action" aria-current="true">
                     <div class="d-flex w-100 justify-content-between">
-                        <h5 class="mb-1">{{ $employees->name }}</h5>
+                        <h5 class="mb-1">{{ $employees->name }} ({{ $employees->age }})</h5>
                         <small>3 days ago</small>
                     </div>
-                    <p class="mb-1">{{$employees->position}}</p>
-                    <small>{{$employees->description}}</small>
+                    <p class="mb-1">{{$employees->address}}</p>
+                    <small>{{$employees->phone}}</small>
                 </a>
             @endforeach
-
-        <!-- <div class="list-group">
-            <a href="#" class="list-group-item list-group-item-action" aria-current="true">
-                <div class="d-flex w-100 justify-content-between">
-                    <h5 class="mb-1">Andi</h5>
-                    <small>3 days ago</small>
-                </div>
-                <p class="mb-1">Manager</p>
-                <small>Lorem ipsum dolor sit amet.</small>
-            </a>
-            <a href="#" class="list-group-item list-group-item-action">
-                <div class="d-flex w-100 justify-content-between">
-                    <h5 class="mb-1">Andi</h5>
-                    <small class="text-body-secondary">3 days ago</small>
-                </div>
-                <p class="mb-1">Manager</p>
-                <small class="text-body-secondary">Lorem ipsum dolor sit amet.</small>
-            </a>
-            <a href="#" class="list-group-item list-group-item-action">
-                <div class="d-flex w-100 justify-content-between">
-                    <h5 class="mb-1">Andi</h5>
-                    <small class="text-body-secondary">3 days ago</small>
-                </div>
-                <p class="mb-1">Manager</p>
-                <small class="text-body-secondary">Lorem ipsum dolor sit amet.</small>
-            </a> -->
         </div>
     </div>
 @endsection
