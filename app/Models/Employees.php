@@ -9,4 +9,11 @@ class Employees extends Model
 {
     use HasFactory;
     protected $fillable = ['name', 'age', 'address', 'phone'];
+    protected function casts(): array
+    {
+        return [
+            'created_at' => 'datetime:Y-m-d H:i',
+            'updated_at' => 'datetime:Y-m-d H;i'
+        ];
+    }
 }

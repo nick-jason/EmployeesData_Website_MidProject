@@ -1,47 +1,116 @@
-.margin-overall
-{
-    margin-top: 20px;
-    margin-left: 30px;
-    margin-right: 30px;
-}
-
-.align-middle
-{
-    text-align: center;
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 .text-header
 {
     margin-top: 15%;
+    text-align: center;
     font-size: 50px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-weight: bold;
 }
 
 .text-desc
 {
     font-size: 19px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    margin-left: 300px;
-    margin-right: 300px;
-    color: grey;
-}
-
-.paragraph-mid
-{
-    font-size: 19px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     text-align: justify;
-    margin-left: 300px;
-    margin-right: 300px;
+    width: 700px;
+    position: relative;
+    margin: auto;
     color: grey;
 }
 
-.home-image
+.box-add-employees
 {
-    background-image: url("https://www.shutterstock.com/image-photo/blurred-office-setting-people-working-600nw-2672786757.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: scroll;
-    background-color: #cccccc75;
+    width: 600px;
+    height: fit-content;
+    position: relative;
+    margin: auto;
+    background-color: rgba(241, 241, 241, 0.603);
+    background-image: linear-gradient(to bottom right, rgb(173, 217, 159), rgb(85, 140, 76));
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0px 0px 10px 6px  rgba(0, 0, 0, 0.100);
+}
+
+.btn-outline1
+{
+    background-color: transparent;
+    color: rgb(52, 52, 52);
+    border-color: rgb(52, 52, 52);
+}
+
+.btn-outline1:hover
+{
+    background-color: rgb(52, 52, 52);
+    color: rgb(255, 255, 255);
+    border-color: rgb(201, 201, 201);
+}
+
+.btn-submit
+{
+    background-color: white;
+    color: rgb(52, 52, 52);
+    border-color: lightgray;
+}
+
+.btn-submit:hover
+{
+    background-color: rgb(201, 201, 201);
+    color: rgb(52, 52, 52);
+    border-color: lightgray;
+}
+
+.btn-submit-outline
+{
+    background-color: transparent;
+    color: white;
+    border-color: white;
+    border-width: 2px;
+}
+
+.btn-submit-outline:hover
+{
+    background-color: whitesmoke;
+    color: rgb(52, 52, 52);
+    border-color: whitesmoke;
+}
+
+.dropdown-item:hover
+{
+    background-color: rgb(45, 45, 45);
+}
+
+.btn-edit
+{
+    padding: 2px;
+    padding-inline: 8px;
+    background-color: transparent;
+    color: rgb(52, 52, 52);
+    margin: 0;
+}
+
+.btn-edit:hover
+{
+    background-color: transparent;
+    color: rgb(52, 52, 52);
+    border-color: rgb(52, 52, 52);
+}
+
+.btn-delete
+{
+    padding: 2px;
+    padding-inline: 8px;
+    background-color: transparent;
+    color: #e72929;
+    margin: 0;
+}
+
+.btn-delete:hover
+{
+    background-color: #e72929;
+    color: white;
+    border-bottom-color: #e72929;
 }

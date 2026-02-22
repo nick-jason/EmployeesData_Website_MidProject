@@ -20,8 +20,6 @@
 @endsection
 
 @section('about_us')
-    <div class="align-middle">
-        <p class="text-header">About Us</p>
-        <p class="paragraph-mid">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, molestiae sapiente iure dolore beatae, quisquam nemo, natus itaque numquam necessitatibus aspernatur iste labore exercitationem voluptate rerum in? Quos, illo veniam.</p>
-    </div>
+    <p class="text-header" style="margin-top: 10%">About Us</p>
+    <p class="text-desc">Welcome to the official employee management platform website of PT ECOAS, developed to support the company's internal operations efficiently. This website serves as a centralized system for displaying employee lists, adding new employee data, updating existing staff information, and managing the deletion of employee data who are no longer working at PT ECOAS, ensuring that our human resources data is always accurate and well-managed.</p>
 @endsection

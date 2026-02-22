@@ -20,8 +20,8 @@
 @endsection
 
 @section('konten_utama')
-    <div class="align-middle">
-        <p class="text-header">Welcome to PT ECOAS Page</p>
-        <p class="text-desc">A website to manage company employment</p>
+    <div class="box">
+        <p class="text-header">PT ECOAS Employee Management Page</p>
+        <p class="text-desc" style="text-align: center;">A website to manage company employment</p>
     </div>
 @endsection

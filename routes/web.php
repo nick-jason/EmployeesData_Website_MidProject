@@ -20,6 +20,7 @@ Route::get('/view-employees', [EmployeesController::class,'showEmployees']);
 Route::get('/add-employees', [EmployeesController::class, 'showCreate']);
 Route::post('/create', [EmployeesController::class, 'createEmployees']);
 
-Route::get('/test', function () {
-    return view('learning');
-});
+Route::get('/employee/{id}',[EmployeesController::class, 'showUpdate'])->name('showUpdate');
+Route::patch('/employee/{id}', [EmployeesController::class, 'updateEmployees']);
+
+Route::delete('/delete/{id}', [EmployeesController::class, 'delete'])->name('delete');
